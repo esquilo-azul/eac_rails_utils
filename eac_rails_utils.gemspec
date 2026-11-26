@@ -16,8 +16,8 @@ Gem::Specification.new do |s|
   s.required_ruby_version = '>= 3.2' # rubocop:disable Gemspec/RequiredRubyVersion
 
   s.add_dependency 'bootstrap-sass', '~> 3.4', '>= 3.4.1'
-  s.add_dependency 'eac_ruby_base1', '~> 0.1', '>= 0.1.1'
-  s.add_dependency 'rails', '>= 7.2'
+  s.add_dependency 'eac_ruby_base1', '~> 0.1', '>= 0.1.2'
+  s.add_dependency 'rails', '~> 8.1.4', '>= 8.1.4.1'
   s.add_dependency 'sprockets-rails', '~> 3.5', '>= 3.5.2'
   s.add_dependency 'virtus', '~> 2.0'
 
@@ -25,5 +25,5 @@ Gem::Specification.new do |s|
   # https://github.com/ncri/nested_form_fields
   s.add_dependency 'nested_form_fields', '~> 0.8', '>= 0.8.4'
 
-  s.add_development_dependency 'eac_rails_gem_support', '~> 0.15', '>= 0.15.2'
+  s.add_development_dependency 'eac_rails_gem_support', '~> 0.15', '>= 0.15.3'
 end
